@@ -7,7 +7,7 @@ Webpage: www.ormbunkar.se/aliview
 
 <strong>AliView is yet another alignment viewer and editor, but this one is probably one of the fastest and most intuitive to use, less bloated and hopefully in your likings...</strong>
 
-The general idea when designing this program has always been speed, light-weight and simplicity, all new functions were always optimized so they did not affect the general performance and capability to work with unlimited file sizes.
+The general idea when designing this program has always been speed, light-weight and simplicity, all new functions were always optimized so they did not affect the general performance and capability to swiftly work with large alignments.
 
 A need to easily sort, view, remove, edit and merge sequences from large transcriptome datasets initiated the work with the program.
 - edit (manually)

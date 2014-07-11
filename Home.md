@@ -5,7 +5,7 @@ AliView
 Download: www.ormbunkar.se/aliview/downloads
 Webpage: www.ormbunkar.se/aliview
 
-<strong>AliView is yet another alignment viewer and editor, but this one is probably one of the fastest and most intuitive to use, less bloated and hopefully to your liking.</strong>
+AliView is yet another alignment viewer and editor, but this one is probably one of the fastest and most intuitive to use, less bloated and hopefully to your liking.
 
 The general idea when designing this program has always been **usability** and **speed**, all new functions are optimized so they do not affect the general performance and capability to work swiftly with large alignments. 
 

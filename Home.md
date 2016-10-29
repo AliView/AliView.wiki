@@ -9,4 +9,4 @@ Download: www.ormbunkar.se/aliview/downloads
 
 Webpage: www.ormbunkar.se/aliview
 
-Help: www.ormbunkar.se/aliview
+Help: http://www.ormbunkar.se/aliview/#TOP_HELP
